@@ -1,15 +1,10 @@
 ## Hi there 👋
 I'm a student & open-source software developer.
 
-![The strongest](B049F38C-C490-44DB-884C-7AFE94C36500.jpeg)
-
-Right now, I'm developing software mods for the video game [Spaceflight Simulator](https://teamcuriosity.com/).
-
 How to reach me:
 - Email: kojamori (at) proton (dot) me
 - Discord: kojamori
 
-### Programming Languages & Frameworks
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#)
 [![Unity](https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white)](#)
