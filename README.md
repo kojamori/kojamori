@@ -2,8 +2,7 @@
 I'm a student & open-source software developer.
 
 How to reach me:
-- Email: kojamori (at) proton (dot) me
-- Discord: kojamori
+- Email: kojamori at proton dot me
 
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#)
